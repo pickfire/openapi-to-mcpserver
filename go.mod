@@ -1,4 +1,4 @@
-module github.com/higress-group/openapi-to-mcpserver
+module github.com/pickfire/openapi-to-mcpserver
 
 go 1.23.0
 
